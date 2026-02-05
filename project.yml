@@ -1,0 +1,30 @@
+name: NumFlow
+options:
+  bundleIdPrefix: com.ericargyle
+settings:
+  DEVELOPMENT_TEAM: ""
+  IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+packages: {}
+targets:
+  NumFlow:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.ericargyle.numflow
+      MARKETING_VERSION: 1.0
+      CURRENT_PROJECT_VERSION: 1
+      TARGETED_DEVICE_FAMILY: "1" # iPhone
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: NumFlow
+        UILaunchScreen:
+          UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIUserInterfaceStyle: Light
